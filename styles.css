@@ -1,0 +1,43 @@
+body {
+    background-color: hsl(0, 0%, 0%);
+}
+
+h1 {
+    color:deeppink;
+    position:relative;
+    text-align: center;
+    font-family: 'cursive', sans-serif;
+    font-size: 48px;
+    text-shadow: 0 0 5px #ff69b4, 0 0 10px #ff1493, 0  0 20px #ff1493,  0 0 40px #ff00ff
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin: 10px;
+}
+
+.tabs button {
+    background-color: black;
+    color: deeppink;
+    border: 1px solid deeppink;
+    padding: 12px 25px;
+    cursor: pointer;
+    font-family: 'cursive', sans-serif;
+    font-size: 16px;
+}
+.tabs button:hover {
+    background-color: deeppink;
+    color: black;
+    box-shadow: 0 0 20px deeppink;
+}
+.tab-content {
+    padding: 20px;
+    color: white;
+}
+
+.tab-content img {
+   width: 600px;
+   height: 600px;
+    object-fit: contain;
+}
